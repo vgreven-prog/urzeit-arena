@@ -2,7 +2,7 @@
 
 Rundenbasiertes 3D-Kampfspiel im Browser: Saurier, Eiszeit-Riesen, Meeresräuber und Flugsaurier treten gegeneinander an. Inspiriert von den Stop-Motion-Kämpfen aus „The Lost World“ (1925) – jede Runde wird als animierter Zusammenstoß gezeigt.
 
-**Spielen:** https://vgreven-prog.github.io/uhrzeit-arena/
+**Spielen:** https://vgreven-prog.github.io/urzeit-arena/
 
 ## Als App installieren
 - **Android (Chrome):** Seite öffnen → Menü ⋮ → „App installieren“ bzw. „Zum Startbildschirm hinzufügen“
